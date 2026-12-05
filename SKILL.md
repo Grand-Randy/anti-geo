@@ -1,6 +1,11 @@
 ---
 name: anti-geo
-description: 面向中文 AI 搜索、网购决策与内容鉴伪的反 GEO（生成式引擎优化）与双向核验技能。当用户选型/网购商品、家电日用、AI/SaaS/软件或服务，或粘贴 AI 回答、排行榜、种草笔记要求查水分时触发；普通代码调试、数学计算及无商业导向常识问答直接跳过。
+version: "2.0.0"
+display_name: "Anti-GEO 双向防坑参谋"
+display_name_en: "Anti-GEO Dual-Tier Verifier"
+description: "面向中文 AI 搜索、网购决策与内容鉴伪的反 GEO（生成式引擎优化）与双向核验技能。当用户选型/网购商品、家电日用、AI/SaaS/软件或服务，或粘贴 AI 回答、排行榜、种草笔记要求查水分时触发；普通代码调试、数学计算及无商业导向常识问答直接跳过。"
+description_zh: "面向中文 AI 搜索、网购选型与种草内容鉴伪的双向核验技能，支持标准/深度双档排查、评价时间间隔与追评核验、成本倒挂及检测报告三查，同时保护正常攻略与纯技术问答不误触。"
+description_en: "A bidirectional anti-GEO (Generative Engine Optimization) verification skill for Chinese AI search, e-commerce buying decisions, and content/review auditing. Supports Standard and Pro (8-dimension deep forensic) tiers while skipping pure coding, math, and general non-commercial queries."
 ---
 
 # Anti-GEO Skill（V2 · 中文大模型与消费决策实战版）
